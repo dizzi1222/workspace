@@ -91,3 +91,4 @@
 [submodule "dotfiles-wsl-dizzi"]
 	path = dotfiles-wsl-dizzi
 	url = https://github.com/dizzi1222/dotfiles-wsl-dizzi.git
+	branch = main

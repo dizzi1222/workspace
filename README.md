@@ -31,6 +31,7 @@ Workspace con proyectos como submódulos y repos independientes.
 | 23  | `neocursor.nvim`                          | — Predicciones next-edit estilo Cursor para Neovim (ghost text)           |
 | 24  | `opencode.nvim`                           | — Integración de OpenCode dentro de Neovim                                |
 | 25  | `premid-activities`                       | — Fork de PreMiD/Activities: actividades de Discord para Exercism, Mimo, CodeCrafters, CryptoZombies y Speedrun Ethereum (systemd) |
+| 26  | `dotfiles-wsl-dizzi`                      | — Dotfiles de Arch Linux en WSL (Windows)                                 |
 
 > ⭐ `dhardi-laravel` es un **submódulo** de `dizzi1222/dhardi-laravel` (repo público propio).
 > Es el portfolio en Laravel 13/Inertia 3/React 19 con i18n en DE/ES/EN, un gateway LLM con
