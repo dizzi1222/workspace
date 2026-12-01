@@ -32,11 +32,16 @@ Workspace con proyectos como submódulos y repos independientes.
 | 24  | `opencode.nvim`                           | — Integración de OpenCode dentro de Neovim                                |
 | 25  | `premid-activities`                       | — Fork de PreMiD/Activities: actividades de Discord para Exercism, Mimo, CodeCrafters, CryptoZombies y Speedrun Ethereum (systemd) |
 | 26  | `dotfiles-wsl-dizzi`                      | — Dotfiles de Arch Linux en WSL (Windows)                                 |
+| 27  | `cazar-presas` 🔒                         | — Selector de clientes locales sin web (Google Maps) con WhatsApp directo |
 
 > ⭐ `dhardi-laravel` es un **submódulo** de `dizzi1222/dhardi-laravel` (repo público propio).
 > Es el portfolio en Laravel 13/Inertia 3/React 19 con i18n en DE/ES/EN, un gateway LLM con
 > retry, circuit breaker, fallback, caché, guardrails y golden dataset, y multi-tenancy por
 > instancia. Desplegado en Vercel como contenedor (FrankenPHP): `dhardi-laravel.vercel.app`.
+
+> 🔒 `cazar-presas` es un **submódulo privado** de `dizzi1222/cazar-presas`: el selector de negocios
+> de Jarabacoa y Santiago sin web propia, con filtros y botón de WhatsApp. Es privado porque guarda
+> teléfonos de negocios y el guion de venta.
 
 ## 🔧 Restaurar todos los proyectos
 
@@ -274,6 +279,19 @@ PRs al store: [PreMiD/Activities#11527](https://github.com/PreMiD/Activities/pul
 [#11544](https://github.com/PreMiD/Activities/pull/11544) (CryptoZombies) y
 [#11545](https://github.com/PreMiD/Activities/pull/11545) (Speedrun Ethereum).
 Las imágenes de `metadata.json` viven en la rama `premid-assets` del fork.
+
+### cazar-presas (selector de prospectos, HTML/CSS/JS vanilla)
+
+```bash
+cd cazar-presas
+# Abre index.html directo en el navegador
+# O sirve con python:
+python3 -m http.server 8084
+# → http://localhost:8084
+```
+
+Tras una nueva cacería con Hermes (skill `local-business-prospecting`), regenera los datos con
+`python3 scripts/build_data.py data/leads_all.json --fecha AAAA-MM-DD`.
 
 ### PTD-Talento Back (Express + TypeORM + PostgreSQL)
 

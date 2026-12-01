@@ -92,3 +92,7 @@
 	path = dotfiles-wsl-dizzi
 	url = https://github.com/dizzi1222/dotfiles-wsl-dizzi.git
 	branch = main
+[submodule "cazar-presas"]
+	path = cazar-presas
+	url = https://github.com/dizzi1222/cazar-presas.git
+	branch = main
