@@ -88,3 +88,6 @@
 [submodule "premid-activities"]
 	path = premid-activities
 	url = https://github.com/dizzi1222/premid-activities.git
+[submodule "dotfiles-wsl-dizzi"]
+	path = dotfiles-wsl-dizzi
+	url = https://github.com/dizzi1222/dotfiles-wsl-dizzi.git
