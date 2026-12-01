@@ -215,3 +215,6 @@ rsv-travelermap-force/obj/
 # Repos independientes del workspace (los clona setup.sh, NO son submódulos)
 ptd-talento-back/
 ptd-talento-front/
+
+# Claves reales: solo local (ver *.example)
+.env.n8n

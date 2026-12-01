@@ -67,6 +67,8 @@ chmod +x setup.sh
 
 > 🎮 `premid-activities` es el **fork** `dizzi1222/premid-activities` de [PreMiD/Activities](https://github.com/PreMiD/Activities) con las actividades **Exercism** (`websites/E/Exercism`, App ID de Discord `1574465540955701381`), **Mimo** (`websites/M/Mimo`, `1575302343379918969`), **CodeCrafters** (`websites/C/CodeCrafters`, `1575345735249961142`), **CryptoZombies** (`websites/C/CryptoZombies`, `1575346253439697026`) y **Speedrun Ethereum** (`websites/S/Speedrun Ethereum`, `1575345922563510392`). El instalador [`systemd/premid-dev-install.sh`](systemd/premid-dev-install.sh) (lo llaman `setup.sh` y `~/bazzite-install.sh`) corre `npm ci` si faltan las dependencias (también compila el CLI `pmd`) e instala el servicio de usuario `premid-dev` ([`systemd/premid-dev.service`](systemd/premid-dev.service)), que deja [`premid-serve.mjs`](systemd/premid-serve.mjs) siempre sirviendo las cinco actividades a la extensión. Remote `upstream` → PreMiD/Activities para sincronizar y abrir el PR al store.
 
+> 🔒 **Contenido privado:** las notas personales y los `.env` no viven en este repo. [`privado-sync.sh`](privado-sync.sh) copia los archivos ignorados a una carpeta privada de Drive (`check` compara, `pull` los trae). Las claves de n8n son solo locales: copia `n8n-config/.env.n8n.example` a `.env.n8n`.
+
 ## 📐 Breakpoints móviles (convención)
 
 Umbral móvil XS: **`≤ 480px`** (antes `450px`, luego `468px`) en todos los proyectos.
