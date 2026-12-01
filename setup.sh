@@ -43,6 +43,7 @@ git submodule update --init --recursive dataimpulse-mcp
 git submodule update --init --recursive dhardi-laravel
 git submodule update --init --recursive premid-activities
 git submodule update --init --recursive dotfiles-wsl-dizzi
+git submodule update --init --recursive cazar-presas
 
 echo ""
 echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
@@ -90,6 +91,7 @@ cd ../opencode.nvim/ && git checkout main
 cd ../dataimpulse-mcp/ && git checkout main
 cd ../premid-activities/ && git checkout main
 cd ../dotfiles-wsl-dizzi/ && git checkout main
+cd ../cazar-presas/ && git checkout main
 
 # Volver a la raíz del workspace
 cd "$WORKSPACE_DIR"
