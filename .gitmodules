@@ -100,3 +100,7 @@
 	path = appointment-os
 	url = https://github.com/dizzi1222/appointment-os.git
 	branch = main
+[submodule "corsario"]
+	path = corsario
+	url = https://github.com/dizzi1222/corsario.git
+	branch = main

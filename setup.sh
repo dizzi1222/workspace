@@ -45,6 +45,7 @@ git submodule update --init --recursive premid-activities
 git submodule update --init --recursive dotfiles-wsl-dizzi
 git submodule update --init --recursive cazar-presas
 git submodule update --init --recursive appointment-os
+git submodule update --init --recursive corsario
 
 echo ""
 echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
@@ -94,6 +95,7 @@ cd ../premid-activities/ && git checkout main
 cd ../dotfiles-wsl-dizzi/ && git checkout main
 cd ../cazar-presas/ && git checkout main
 cd ../appointment-os/ && git checkout main
+cd ../corsario/ && git checkout main
 
 # Volver a la raíz del workspace
 cd "$WORKSPACE_DIR"
@@ -151,6 +153,18 @@ if [ -d "appointment-os" ] && [ -f "appointment-os/go.mod" ]; then
     cp .env.example .env
     echo "  ⚠️ appointment-os: .env creado desde .env.example; genera APP_KEY con 'laravel key:generate'"
   fi
+  cd "$WORKSPACE_DIR"
+fi
+
+echo ""
+echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
+echo "${CYAN}Instalando dependencias de corsario (Next.js + MDX)...${RESET}"
+echo ""
+
+# Submódulo privado: si no hay acceso al repo, el paso 1 no lo clona y esto se salta.
+if [ -d "corsario" ] && [ -f "corsario/package.json" ]; then
+  cd corsario
+  npm install --silent
   cd "$WORKSPACE_DIR"
 fi
 

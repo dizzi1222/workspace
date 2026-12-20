@@ -34,6 +34,7 @@ Workspace con proyectos como submódulos y repos independientes.
 | 26  | `dotfiles-wsl-dizzi`                      | — Dotfiles de Arch Linux en WSL (Windows)                                 |
 | 27  | `cazar-presas` 🔒                         | — Selector de clientes locales sin web (Google Maps) con WhatsApp directo |
 | 28  | `appointment-os` 🔒                       | — Reservas para salas de gaming (Laravel for Go + PostgreSQL + Inertia React) |
+| 29  | `corsario` 🔒                             | — Web v0 de seguridad ofensiva: bitácora MDX (Next.js + Tailwind)          |
 
 > ⭐ `dhardi-laravel` es un **submódulo** de `dizzi1222/dhardi-laravel` (repo público propio).
 > Es el portfolio en Laravel 13/Inertia 3/React 19 con i18n en DE/ES/EN, un gateway LLM con
@@ -48,6 +49,10 @@ Workspace con proyectos como submódulos y repos independientes.
 > para salas de gaming físicas (Marilópez / Santiago, RD) en Laravel for Go, con PostgreSQL
 > (`tstzrange` contra dobles reservas). Es privado porque es un producto comercial; la investigación,
 > decks y propuestas viven en Drive, no en el repo.
+
+> 🏴‍☠️ `corsario` es un **submódulo privado** de `dizzi1222/corsario`: web v0 con bitácora MDX de
+> hallazgos de seguridad divulgados. Es privado mientras no haya activos públicos; propuestas,
+> naming y el preset 3D del globo viven en Drive, no en el repo.
 
 ## 🔧 Restaurar todos los proyectos
 
@@ -310,6 +315,16 @@ go test ./...                    # tests de features
 ```
 
 Requiere Go ≥ 1.27, Node.js, podman y la [Laravel CLI](https://github.com/laravel/cli) en `~/.laravel/bin`.
+
+### corsario (Next.js + Tailwind + MDX)
+
+```bash
+cd corsario
+npm install
+npm run dev                      # → http://localhost:3000
+```
+
+Las entradas de la bitácora van en `content/bitacora/*.mdx` (`draft: true` no se publica).
 
 ### PTD-Talento Back (Express + TypeORM + PostgreSQL)
 
