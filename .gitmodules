@@ -96,3 +96,7 @@
 	path = cazar-presas
 	url = https://github.com/dizzi1222/cazar-presas.git
 	branch = main
+[submodule "appointment-os"]
+	path = appointment-os
+	url = https://github.com/dizzi1222/appointment-os.git
+	branch = main

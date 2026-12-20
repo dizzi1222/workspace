@@ -44,6 +44,7 @@ git submodule update --init --recursive dhardi-laravel
 git submodule update --init --recursive premid-activities
 git submodule update --init --recursive dotfiles-wsl-dizzi
 git submodule update --init --recursive cazar-presas
+git submodule update --init --recursive appointment-os
 
 echo ""
 echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
@@ -92,6 +93,7 @@ cd ../dataimpulse-mcp/ && git checkout main
 cd ../premid-activities/ && git checkout main
 cd ../dotfiles-wsl-dizzi/ && git checkout main
 cd ../cazar-presas/ && git checkout main
+cd ../appointment-os/ && git checkout main
 
 # Volver a la raíz del workspace
 cd "$WORKSPACE_DIR"
@@ -132,6 +134,24 @@ if [ -d "dhardi-laravel" ]; then
 
   php artisan migrate --seed --force --quiet
   cd ..
+fi
+
+echo ""
+echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
+echo "${CYAN}Instalando dependencias de appointment-os (Laravel for Go + PostgreSQL)...${RESET}"
+echo ""
+
+# Submódulo privado: si no hay acceso al repo, el paso 1 no lo clona y esto se salta.
+# La BD (scripts/db.sh, podman) y las migraciones se dejan para el arranque manual.
+if [ -d "appointment-os" ] && [ -f "appointment-os/go.mod" ]; then
+  cd appointment-os
+  npm install --silent
+  go mod download
+  if [ ! -f .env ]; then
+    cp .env.example .env
+    echo "  ⚠️ appointment-os: .env creado desde .env.example; genera APP_KEY con 'laravel key:generate'"
+  fi
+  cd "$WORKSPACE_DIR"
 fi
 
 echo ""

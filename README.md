@@ -33,6 +33,7 @@ Workspace con proyectos como submódulos y repos independientes.
 | 25  | `premid-activities`                       | — Fork de PreMiD/Activities: actividades de Discord para Exercism, Mimo, CodeCrafters, CryptoZombies y Speedrun Ethereum (systemd) |
 | 26  | `dotfiles-wsl-dizzi`                      | — Dotfiles de Arch Linux en WSL (Windows)                                 |
 | 27  | `cazar-presas` 🔒                         | — Selector de clientes locales sin web (Google Maps) con WhatsApp directo |
+| 28  | `appointment-os` 🔒                       | — Reservas para salas de gaming (Laravel for Go + PostgreSQL + Inertia React) |
 
 > ⭐ `dhardi-laravel` es un **submódulo** de `dizzi1222/dhardi-laravel` (repo público propio).
 > Es el portfolio en Laravel 13/Inertia 3/React 19 con i18n en DE/ES/EN, un gateway LLM con
@@ -42,6 +43,11 @@ Workspace con proyectos como submódulos y repos independientes.
 > 🔒 `cazar-presas` es un **submódulo privado** de `dizzi1222/cazar-presas`: el selector de negocios
 > de Jarabacoa y Santiago sin web propia, con filtros y botón de WhatsApp. Es privado porque guarda
 > teléfonos de negocios y el guion de venta.
+
+> 🎮 `appointment-os` es un **submódulo privado** de `dizzi1222/appointment-os`: sistema de reservas
+> para salas de gaming físicas (Marilópez / Santiago, RD) en Laravel for Go, con PostgreSQL
+> (`tstzrange` contra dobles reservas). Es privado porque es un producto comercial; la investigación,
+> decks y propuestas viven en Drive, no en el repo.
 
 ## 🔧 Restaurar todos los proyectos
 
@@ -292,6 +298,18 @@ python3 -m http.server 8084
 
 Tras una nueva cacería con Hermes (skill `local-business-prospecting`), regenera los datos con
 `python3 scripts/build_data.py data/leads_all.json --fecha AAAA-MM-DD`.
+
+### appointment-os (Laravel for Go + PostgreSQL + Inertia React)
+
+```bash
+cd appointment-os
+scripts/db.sh up                 # PostgreSQL 17 con podman en 127.0.0.1:5432
+~/.laravel/bin/laravel migrate
+~/.laravel/bin/laravel dev       # → http://localhost:8000
+go test ./...                    # tests de features
+```
+
+Requiere Go ≥ 1.27, Node.js, podman y la [Laravel CLI](https://github.com/laravel/cli) en `~/.laravel/bin`.
 
 ### PTD-Talento Back (Express + TypeORM + PostgreSQL)
 
