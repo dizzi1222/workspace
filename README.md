@@ -45,12 +45,12 @@ Workspace con proyectos como submódulos y repos independientes.
 > de Jarabacoa y Santiago sin web propia, con filtros y botón de WhatsApp. Es privado porque guarda
 > teléfonos de negocios y el guion de venta.
 
-> 🎮 `appointment-os` es un **submódulo privado** de `dizzi1222/appointment-os`: sistema de reservas
+> 🎮 `appointment-os` es un **submódulo privado** de `cotorra-ong/appointment-os` (organización COTORRA): sistema de reservas
 > para salas de gaming físicas (Marilópez / Santiago, RD) en Laravel for Go, con PostgreSQL
 > (`tstzrange` contra dobles reservas). Es privado porque es un producto comercial; la investigación,
 > decks y propuestas viven en Drive, no en el repo.
 
-> 🏴‍☠️ `corsario` es un **submódulo privado** de `dizzi1222/corsario`: web v0 con bitácora MDX de
+> 🏴‍☠️ `corsario` es un **submódulo privado** de `cotorra-ong/corsario` (organización COTORRA): web v0 con bitácora MDX de
 > hallazgos de seguridad divulgados. Es privado mientras no haya activos públicos; propuestas,
 > naming y el preset 3D del globo viven en Drive, no en el repo.
 
