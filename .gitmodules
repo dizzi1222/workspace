@@ -6,10 +6,6 @@
   branch = main  # <-- Esta línea es importante
 	path = FCTicService.github.6c-Diego-05
 	url = https://github.com/dizzi1222/FCTicService.github.6c-Diego-05
-[submodule "Just-coding"]
-  branch = main  # <-- Esta línea es importante
-	path = Just-coding
-	url = https://github.com/dizzi1222/Just-coding
 [submodule "Librezam"]
 	branch = main  # <-- Esta línea es importante
 	path = Librezam
@@ -103,4 +99,24 @@
 [submodule "corsario"]
 	path = corsario
 	url = https://github.com/cotorra-ong/corsario.git
+	branch = main
+[submodule "arquitectura-wp-claude-demo"]
+	path = arquitectura-wp-claude-demo
+	url = https://github.com/dizzi1222/arquitectura-wp-claude-demo.git
+	branch = main
+[submodule "cronica"]
+	path = cronica
+	url = https://github.com/dizzi1222/cronica.git
+	branch = main
+[submodule "subastas-wp-demo"]
+	path = subastas-wp-demo
+	url = https://github.com/dizzi1222/subastas-wp-demo.git
+	branch = main
+[submodule "ventas-online-wp-demo"]
+	path = ventas-online-wp-demo
+	url = https://github.com/dizzi1222/casa-arena-shop.git
+	branch = main
+[submodule "webs-leadgen-demo"]
+	path = webs-leadgen-demo
+	url = https://github.com/dizzi1222/webs-leadgen-demo.git
 	branch = main

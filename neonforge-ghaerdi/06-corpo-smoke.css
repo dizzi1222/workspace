@@ -1,0 +1,136 @@
+/* preset 06-corpo-smoke · code NkRsjW · roundtrip OK */
+:root {
+	color-scheme: dark;
+
+	/* genre · non-tweakable tokens */
+	--nf-genre: corpo;
+	--nf-hue: 250;
+	--nf-bg-l: 0.13;
+	--nf-bg-c: 0.008;
+	/* corpo — soft glassy, receding borders */
+		--nf-blur: 20px;
+		--nf-panel-shadow: 0 20px 60px oklch(0 0 0 / 0.4);
+		--nf-bg-l: 0.14;
+		--nf-bg-c: 0.008;
+		--background: color-mix(in srgb, oklch(0.95 0.21 118) 4%, oklch(0.14 0.008 250));
+		--nf-glass: color-mix(in srgb, oklch(0.95 0.21 118) 5%, oklch(1 0 0 / 0.03));
+		--nf-glass-strong: color-mix(in srgb, oklch(0.95 0.21 118) 7%, oklch(1 0 0 / 0.05));
+		--nf-glass-hover: color-mix(in srgb, oklch(0.95 0.21 118) 9%, oklch(1 0 0 / 0.07));
+		--card: color-mix(in srgb, oklch(0.95 0.21 118) 2%, oklch(0.17 0.01 250));
+		--popover: color-mix(in srgb, oklch(0.95 0.21 118) 2%, oklch(0.16 0.01 250));
+		--secondary: color-mix(in srgb, oklch(0.95 0.21 118) 3%, oklch(0.22 0.012 250));
+		--muted: color-mix(in srgb, oklch(0.95 0.21 118) 2%, oklch(0.2 0.012 250));
+		--accent: color-mix(in srgb, oklch(0.95 0.21 118) 3%, oklch(0.23 0.012 250));
+		--nf-glass-border: oklch(1 0 0 / 0.07);
+		--nf-glass-highlight: oklch(1 0 0 / 0.06);
+		--border: oklch(0.93 0.01 250 / 0.07);
+		--input: oklch(0.93 0.01 250 / 0.09);
+		--nf-glow-primary: 0 0 8px oklch(var(--nf-accent-l) var(--nf-accent-c) var(--nf-accent-h) / 0.16);
+		--nf-glow-destructive: 0 0 8px oklch(0.62 0.26 25 / 0.18);
+		--nf-glow-success: 0 0 8px oklch(0.95 0.21 118 / 0.16);
+		--nf-glow-warning: 0 0 8px oklch(0.82 0.15 70 / 0.16);
+		--nf-glow-info: 0 0 8px oklch(0.87 0.14 230 / 0.18);
+		--nf-chamfer-sm: 0.2rem;
+		--nf-chamfer-md: 0.35rem;
+		--nf-chamfer-lg: 0.5rem;
+		--nf-round-radius: 0.5rem;
+		--radius: 0.375rem;
+		--ring: oklch(var(--nf-accent-l) var(--nf-accent-c) var(--nf-accent-h) / 0.3);
+		--nf-font-mono: "Share Tech Mono", ui-monospace, "SFMono-Regular", monospace;
+
+	/* primary */
+	--primary: oklch(0.95 0.21 118);
+	--primary-foreground: oklch(0.17 0.03 118);
+
+	/* semantic · feedback colors */
+	--destructive: oklch(0.62 0.26 25);
+	--destructive-foreground: oklch(0.985 0.005 15);
+	--success: oklch(0.72 0.19 40);
+	--success-foreground: oklch(0.985 0.005 40);
+	--warning: oklch(0.82 0.15 70);
+	--warning-foreground: oklch(0.985 0.005 70);
+	--info: oklch(0.62 0.2 40);
+	--info-foreground: oklch(0.985 0.005 40);
+
+	/* structure */
+	--border: oklch(0.93 0.01 250 / 0.1);
+	--input: oklch(0.93 0.01 250 / 0.13);
+	--ring: oklch(0.95 0.21 118 / 0.5);
+
+	/* accent axis */
+	--nf-accent-l: 0.95;
+	--nf-accent-c: 0.21;
+	--nf-accent-h: 118;
+	--nf-accent-fg-l: 0.17;
+
+	/* chart palette */
+	--chart-1: oklch(0.95 0.21 118);
+	--chart-2: oklch(0.87 0.14 230);
+	--chart-3: oklch(0.93 0.19 110);
+	--chart-4: oklch(0.8 0.18 145);
+	--chart-5: oklch(0.95 0.005 250);
+
+	/* fonts */
+	--nf-font-heading: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+	--nf-font-body: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+
+	/* corner shape */
+		--nf-corner-tr: 0;
+		--nf-corner-bl: 0;
+		--nf-radius-tr: 0;
+		--nf-radius-bl: 0;
+}
+
+:root[data-nf-mode="light"] {
+	color-scheme: light;
+	--nf-bg-l: 0.9;
+	--nf-bg-c: 0.008;
+	--nf-accent-l: 0.45;
+	--nf-accent-fg-l: 0.96;
+	--primary: oklch(0.45 0.21 118);
+	--primary-foreground: oklch(0.96 0.03 118);
+
+	--background: color-mix(in srgb, oklch(0.95 0.21 118) 6%, oklch(0.885 0.008 250));
+	--foreground: oklch(0.16 0.015 250);
+	--card: color-mix(in srgb, oklch(0.95 0.21 118) 5%, oklch(0.975 0.008 250));
+	--card-foreground: oklch(0.16 0.015 250);
+	--popover: color-mix(in srgb, oklch(0.95 0.21 118) 5%, oklch(0.97 0.008 250));
+	--popover-foreground: oklch(0.16 0.015 250);
+	--secondary: color-mix(in srgb, oklch(0.95 0.21 118) 6%, oklch(0.94 0.008 250));
+	--secondary-foreground: oklch(0.24 0.015 250);
+	--muted: color-mix(in srgb, oklch(0.95 0.21 118) 5%, oklch(0.92 0.008 250));
+	--muted-foreground: oklch(0.4 0.02 250);
+	--accent: color-mix(in srgb, oklch(0.95 0.21 118) 6%, oklch(0.93 0.008 250));
+	--accent-foreground: oklch(0.18 0.015 250);
+
+	--nf-glass: color-mix(in srgb, oklch(0.95 0.21 118) 4%, oklch(1 0 0 / 0.42));
+	--nf-glass-strong: color-mix(in srgb, oklch(0.95 0.21 118) 6%, oklch(1 0 0 / 0.6));
+	--nf-glass-hover: color-mix(in srgb, oklch(0.95 0.21 118) 8%, oklch(1 0 0 / 0.75));
+	--nf-glass-accent: color-mix(in srgb, oklch(0.95 0.21 118) 7%, oklch(1 0 0 / 0.55));
+	--nf-glass-accent-strong: color-mix(in srgb, oklch(0.95 0.21 118) 10%, oklch(1 0 0 / 0.7));
+	--nf-glass-highlight: oklch(1 0 0 / 0.6);
+	--nf-glass-border: oklch(0 0 0 / 0.12);
+
+	--border: color-mix(in srgb, oklch(0.95 0.21 118) 12%, oklch(0 0 0 / 0.16));
+	--input: color-mix(in srgb, oklch(0.95 0.21 118) 15%, oklch(0 0 0 / 0.22));
+
+	--destructive: oklch(0.48 0.22 25);
+	--destructive-foreground: oklch(0.985 0.005 25);
+	--success: oklch(0.5 0.16 40);
+	--success-foreground: oklch(0.985 0.005 40);
+	--warning: oklch(0.55 0.14 70);
+	--warning-foreground: oklch(0.985 0.005 70);
+	--info: oklch(0.45 0.17 40);
+	--info-foreground: oklch(0.985 0.005 40);
+
+	--nf-grid: oklch(0 0 0 / 0.07);
+	--nf-panel-shadow: 0 3px 10px oklch(0 0 0 / 0.1);
+	--ring: oklch(0.45 0.21 118 / 0.6);
+
+	--nf-glow-primary: 0 0 12px color-mix(in srgb, oklch(0.45 0.21 118) 35%, transparent);
+	--nf-glow-destructive: 0 0 12px color-mix(in srgb, oklch(0.48 0.22 25) 40%, transparent);
+	--nf-glow-success: 0 0 12px color-mix(in srgb, oklch(0.5 0.16 40) 35%, transparent);
+	--nf-glow-warning: 0 0 12px color-mix(in srgb, oklch(0.55 0.14 70) 35%, transparent);
+	--nf-glow-info: 0 0 12px color-mix(in srgb, oklch(0.45 0.17 40) 40%, transparent);
+	--nf-glow-soft: 0 0 10px oklch(0 0 0 / 0.08);
+}

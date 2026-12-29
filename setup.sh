@@ -46,6 +46,11 @@ git submodule update --init --recursive dotfiles-wsl-dizzi
 git submodule update --init --recursive cazar-presas
 git submodule update --init --recursive appointment-os
 git submodule update --init --recursive corsario
+git submodule update --init --recursive arquitectura-wp-claude-demo
+git submodule update --init --recursive cronica
+git submodule update --init --recursive subastas-wp-demo
+git submodule update --init --recursive ventas-online-wp-demo
+git submodule update --init --recursive webs-leadgen-demo
 
 echo ""
 echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
@@ -73,8 +78,8 @@ echo ""
 
 cd ./Librezam/ && git checkout main
 cd ../GLAZE-WM-make-windows-pretty-main-dizzi/ && git checkout main
-cd ../retro-portfolio/ && git checkout main
-cd ../kimu-underground/ && git checkout main
+cd ../retro-portfolio/ && git checkout master
+cd ../kimu-underground/ && git checkout master
 cd ../portfolio-terminal-dhardi/ && git checkout main
 cd ../FCTicService.github.6c-Diego-05/ && git checkout main
 cd ../REACT-Diego-Dizzi-Dashboard/ && git checkout main
@@ -96,9 +101,25 @@ cd ../dotfiles-wsl-dizzi/ && git checkout main
 cd ../cazar-presas/ && git checkout main
 cd ../appointment-os/ && git checkout main
 cd ../corsario/ && git checkout main
+cd ../arquitectura-wp-claude-demo/ && git checkout main
+cd ../cronica/ && git checkout main
+cd ../subastas-wp-demo/ && git checkout main
+cd ../ventas-online-wp-demo/ && git checkout main
+cd ../webs-leadgen-demo/ && git checkout main
 
 # Volver a la raíz del workspace
 cd "$WORKSPACE_DIR"
+
+echo ""
+echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
+echo "${AZUL}Paso 6: Configurando pusheo simultáneo de workspace...${RESET}"
+echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
+echo ""
+
+git remote set-url origin https://github.com/dizzi1222/workspace.git
+git remote set-url --add --push origin https://github.com/dizzi1222/workspace.git
+git remote set-url --add --push origin https://github.com/dhardi007/workspace.git
+git config submodule.recurse true
 
 echo ""
 echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"

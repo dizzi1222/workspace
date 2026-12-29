@@ -35,6 +35,11 @@ Workspace con proyectos como submódulos y repos independientes.
 | 27  | `cazar-presas` 🔒                         | — Selector de clientes locales sin web (Google Maps) con WhatsApp directo |
 | 28  | `appointment-os` 🔒                       | — Reservas para salas de gaming (Laravel for Go + PostgreSQL + Inertia React) |
 | 29  | `corsario` 🔒                             | — Web v0 de seguridad ofensiva: bitácora MDX (Next.js + Tailwind)          |
+| 30  | `arquitectura-wp-claude-demo`             | — Demo de arquitectura web con Claude (propuesta + ajustes de deck)        |
+| 31  | `cronica`                                 | — Proyecto `dizzi1222/cronica`                                             |
+| 32  | `subastas-wp-demo`                        | — Demo de subastas en WordPress                                            |
+| 33  | `ventas-online-wp-demo`                   | — Demo de ventas online (repo `dizzi1222/casa-arena-shop`)                 |
+| 34  | `webs-leadgen-demo`                       | — Demo de webs leadgen                                                     |
 
 > ⭐ `dhardi-laravel` es un **submódulo** de `dizzi1222/dhardi-laravel` (repo público propio).
 > Es el portfolio en Laravel 13/Inertia 3/React 19 con i18n en DE/ES/EN, un gateway LLM con

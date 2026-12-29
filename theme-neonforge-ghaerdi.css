@@ -1,0 +1,49 @@
+/* neonforge preset token override — paleta derivada del portfolio ghaerdi.dev
+ * Base: carbón cálido (#12100c) + tinta crema (#efe6d3) + acento ácido (#dceb5b).
+ * Valores oklch calculados desde los hex del sitio (no es salida del generador).
+ * Para aplicar: igual que theme-neonforge.css — añadir este bloque AL FINAL del
+ * theme.css completo, no reemplazarlo (las utilidades glass-panel, neon-glow, etc. dependen de él).
+ */
+:root {
+	/* genre · non-tweakable tokens (sin cambios respecto al preset original) */
+	--nf-genre: streetkid;
+	--nf-blur: 12px;
+	--radius: 0rem;
+	--nf-round-radius: 0.5rem;
+	--nf-font-mono: "Share Tech Mono", ui-monospace, "SFMono-Regular", monospace;
+
+	/* base surface — carbón cálido del portfolio (paper #12100c) */
+	--nf-hue: 85;
+	--nf-bg-l: 0.174;
+	--nf-bg-c: 0.009;
+
+	/* accent — acento ácido del portfolio (acid #dceb5b) */
+	--nf-accent-l: 0.902;
+	--nf-accent-c: 0.166;
+	--nf-accent-h: 115;
+	--nf-accent-fg-l: 0.18;
+
+	/* glass / bordes en tinta crema (ink #efe6d3) en vez de blanco puro */
+	--nf-glass: color-mix(in srgb, var(--primary) 13%, oklch(0.927 0.027 85.7 / 0.04));
+	--nf-glass-strong: color-mix(in srgb, var(--primary) 18%, oklch(0.927 0.027 85.7 / 0.07));
+	--nf-glass-hover: color-mix(in srgb, var(--primary) 22%, oklch(0.927 0.027 85.7 / 0.1));
+	--nf-glass-highlight: oklch(0.927 0.027 85.7 / 0.1);
+	--nf-glass-border: color-mix(in srgb, var(--primary) 18%, oklch(0.927 0.027 85.7 / 0.12));
+
+	/* glows con el acento ácido y verde de la marca */
+	--nf-glow-primary: 0 0 12px oklch(0.902 0.166 115 / 0.26);
+	--nf-glow-success: 0 0 12px oklch(0.789 0.075 156 / 0.26);
+
+	/* chart palette: ácido, verde, tinta, gris cálido, cobre oscuro */
+	--chart-1: oklch(0.902 0.166 115);
+	--chart-2: oklch(0.789 0.075 156);
+	--chart-3: oklch(0.927 0.027 85.7);
+	--chart-4: oklch(0.635 0.025 78.1);
+	--chart-5: oklch(0.45 0.05 80);
+
+	/* corner shape (sin cambios) */
+	--nf-corner-tr: 0;
+	--nf-corner-bl: 0;
+	--nf-radius-tr: 0;
+	--nf-radius-bl: 0;
+}
