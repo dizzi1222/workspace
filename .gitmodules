@@ -17,7 +17,7 @@
 [submodule "REACT-Diego-Dizzi-Dashboard"]
 	branch = main  # <-- Esta línea es importante
 	path = REACT-Diego-Dizzi-Dashboard
-	url = https://github.com/dhardi007/REACT-Diego-Dizzi-Dashboard
+	url = https://github.com/dizzi1222/REACT-Diego-Dizzi-Dashboard
 [submodule "portfolio-terminal-dhardi"]
 	branch = main  # <-- Esta línea es importante
 	path = portfolio-terminal-dhardi
@@ -36,7 +36,7 @@
 	url = https://github.com/notKimu/retro-portfolio.git
 [submodule "PCE-Agencia"]
 	path = PCE-Agencia
-	url = https://github.com/dhardi007/PCE-Agencia
+	url = https://github.com/dizzi1222/PCE-Agencia
 [submodule "portafolio-eric-godtier"]
 	path = portafolio-eric-godtier
 	url = https://github.com/EricDominici/portafolio-eric-godtier.git

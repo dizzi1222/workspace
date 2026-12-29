@@ -112,13 +112,12 @@ cd "$WORKSPACE_DIR"
 
 echo ""
 echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
-echo "${AZUL}Paso 6: Configurando pusheo simultáneo de workspace...${RESET}"
+echo "${AZUL}Paso 6: Configurando remoto de workspace...${RESET}"
 echo "${AMARILLO}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
 echo ""
 
 git remote set-url origin https://github.com/dizzi1222/workspace.git
-git remote set-url --add --push origin https://github.com/dizzi1222/workspace.git
-git remote set-url --add --push origin https://github.com/dhardi007/workspace.git
+git config --unset-all remote.origin.pushurl 2>/dev/null || true
 git config submodule.recurse true
 
 echo ""
