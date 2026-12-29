@@ -66,7 +66,7 @@ Continuo con el plan definido en workspace/learning-roadmap.md, enfocándome en 
 👾🔳 Spam de mi portfolio (builtin Svelte) porque no xd?: (<https://portfolio-terminal-dhardi.vercel.app/>)
 👾🎨 NeonForge UI theme (proyecto de mi hermano): (<https://neonforge.ghaerdi.dev/> · <https://github.com/ghaerdi/neonforge>) — preset en `workspace/theme-neonforge.css`, candidato UI para el proyecto MongoDB/PCE-Agencia
 👾 Best Neovim config: <https://github.com/dizzi1222/nvim>
-👾📲 Best Termux Setup: (<https://github.com/dhardi007/dotfiles-dizzi/tree/termux>)
+👾📲 Best Termux Setup: (<https://github.com/dizzi1222/dotfiles-dizzi/tree/termux>)
 👾💻 Best NIX OS/Linux Dotfiles Config (<https://github.com/dizzi1222/dotfiles-dizzi>)
 
 — Moraleja:
